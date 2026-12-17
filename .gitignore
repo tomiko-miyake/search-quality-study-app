@@ -1,0 +1,30 @@
+# --- Java / Maven (Spring Boot) ---
+backend/target/
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+
+# --- React / Node.js (Vite) ---
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+dist-ssr/
+*.local
+
+# --- 環境変数・秘密情報（念のため除外） ---
+.env
+.env.*
+*.env
+
+# --- IDE・エディタ設定 ---
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# --- OSの自動生成ファイル ---
+.DS_Store
+Thumbs.db
+desktop.ini
