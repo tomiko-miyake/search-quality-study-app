@@ -165,7 +165,7 @@ search-quality-study-app/
 ### ① リポジトリを取得する場合
 
 ```powershell
-git clone [https://github.com/tomiko-miyake/search-quality-study-app.git](https://github.com/tomiko-miyake/search-quality-study-app.git)
+git clone https://github.com/tomiko-miyake/search-quality-study-app.git
 cd search-quality-study-app
 ```
 
